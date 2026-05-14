@@ -215,13 +215,9 @@ footer {
 
 /*
 
-> 1024px → 3 columnas ✅
-≤ 1024px → 2 columnas ✅
-≤ 768px → 1 columna ✅ (cubre tanto 480–768px como menos de 480px)
 
 Ojo con las reglas, las reglas de media query se aplican en orden, de arriba a abajo, la de
 abajo pisa a la de arriba si ambas se cumplen
-
 
 
 */
@@ -234,24 +230,28 @@ abajo pisa a la de arriba si ambas se cumplen
     flex-direction: column;
     text-align: center;
   }
-
-  #header-container #logo {
+  
+#header-container #logo {
     width: 100px;
     height: 100px;
     margin-bottom: 10px;
   }
-
-  .gallery {
+  
+ .gallery {
     flex-direction: row;
     margin-top: 60px;
   }
-
+  
+  
   .gallery li {
     width: calc(100% / 2);
     justify-content: center;
   }
 
+
+    
 }
+
 
 /* Mobile (≤ 768px): 1 columna */
 @media (max-width: 768px) {
@@ -365,3 +365,5 @@ abajo pisa a la de arriba si ambas se cumplen
   }
  
 }
+
+
